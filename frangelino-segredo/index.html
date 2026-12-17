@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frangelino Segredo · Koteka</title>
+<meta name="claude:search" content="Cartão de visita digital de um membro da equipa de fiscalização da Koteka. Mostra o nome, a função e botões para ligar, enviar WhatsApp, email e abrir o perfil profissional. Estilo sóbrio a preto e creme com padrão geométrico de losangos, como um crachá.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#121212;--card:#f3efe8;--ink:#141414;--mute:#5a5650;--line:#d6d0c6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,Arial,sans-serif;min-height:100vh;display:flex;justify-content:center;padding:24px 16px 40px;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+main{width:100%;max-width:420px;background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 20px 50px #0008}
+.hero{height:190px;position:relative;background:#121212}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.badge{position:absolute;left:24px;bottom:-34px;width:76px;height:76px;border-radius:20px;background:var(--card);display:grid;place-items:center;font-weight:800;font-size:34px;box-shadow:0 0 0 5px #121212}
+.who{padding:52px 24px 8px}
+.role{font-size:13px;font-weight:600;color:var(--mute)}
+h1{margin:6px 0 4px;font-size:40px;line-height:1.05;font-weight:600;letter-spacing:-.02em}
+.full{margin:0;color:var(--mute);font-size:15px}
+</style>
+<main>
+<div class="hero">
+<svg aria-hidden="true" preserveAspectRatio="xMidYMid slice" viewBox="0 0 420 190"><defs><pattern id="d" width="38" height="38" patternUnits="userSpaceOnUse"><polygon points="19,2 36,19 19,36 2,19" fill="none" stroke="#f3efe8" stroke-width="2.6"/><polygon points="19,10 28,19 19,28 10,19" fill="none" stroke="#f3efe8" stroke-width="2.6"/><rect x="17" y="17" width="4" height="4" fill="#f3efe8"/></pattern></defs><rect width="420" height="190" fill="url(#d)"/></svg>
+<div class="badge" aria-hidden="true">K</div>
+</div>
+<div class="who">
+<div class="role">Fiscalização · Koteka</div>
+<h1>Frangelino<br>Segredo</h1>
+<p class="full">Frangelino Segredo</p>
+</div>
+<style>
+ul{list-style:none;margin:20px 0 0;padding:0 16px}
+li{display:flex;align-items:center;gap:6px;border-top:1px solid var(--line)}
+.act{flex:1;display:flex;align-items:center;gap:14px;padding:14px 8px;color:inherit;text-decoration:none;min-height:64px;border-radius:12px}
+.act:hover,.act:focus-visible{background:#e9e3d9;outline:none}
+.act svg{flex:none;width:40px;height:40px;padding:9px;border-radius:12px;background:#121212;stroke:#f3efe8;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.act span{display:flex;flex-direction:column}
+.act b{font-weight:700;font-size:16px}
+.act small{font-size:14px;color:var(--mute);overflow-wrap:anywhere}
+.cp{flex:none;width:44px;height:44px;border:0;border-radius:12px;background:transparent;cursor:pointer;display:grid;place-items:center;color:var(--ink)}
+.cp:hover,.cp:focus-visible{background:#e9e3d9;outline:2px solid #121212}
+.cp svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+footer{margin-top:14px;padding:18px 24px;background:#121212;color:#f3efe8;display:flex;justify-content:space-between;align-items:center;font-size:13px}
+footer b{letter-spacing:.08em;font-weight:800;font-size:15px}
+#t{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#f3efe8;color:#141414;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+</style>
+<ul>
+<li><a class="act" href="tel:+258868653227"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span><b>Ligar</b><small>+258 86 865 3227</small></span></a><button class="cp" data-v="+258 86 865 3227" aria-label="Copiar ligar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg></button></li>
+<li><a class="act" href="https://wa.me/258868653227" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.6-2-1-1 1a4 4 0 0 1-2-2l1-1-1-2z"/></svg><span><b>WhatsApp</b><small>Enviar mensagem</small></span></a></li>
+<li><a class="act" href="mailto:frangelinosegredo@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><b>Email</b><small>frangelinosegredo@gmail.com</small></span></a><button class="cp" data-v="frangelinosegredo@gmail.com" aria-label="Copiar email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg></button></li>
+<li><a class="act" href="https://www.linkedin.com/in/frangelino-segredo-b43265246" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><span><b>LinkedIn</b><small>Ver perfil</small></span></a></li>
+</ul>
+<footer><span>Arquitectura e urbanismo</span><b>KOTEKA</b></footer>
+</main>
+<div id="t" role="status">Copiado</div>
+<script>
+{
+const t=document.getElementById('t');
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{
+ try{await navigator.clipboard.writeText(b.dataset.v);t.textContent='Copiado'}catch(e){t.textContent=b.dataset.v}
+ t.style.opacity=1;clearTimeout(b._h);b._h=setTimeout(()=>t.style.opacity=0,1800);
+}));
+}
+</script>
+</body>
+</html>
